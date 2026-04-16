@@ -1,0 +1,7 @@
+/target/
+/tools/
+*.war
+*.log
+.classpath
+.project
+.settings/
